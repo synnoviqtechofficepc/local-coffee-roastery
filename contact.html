@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+</html>
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Us | Roast House Cafe</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CORRECT CSS LINK -->
+  <link rel="stylesheet" href="./css/style.css" />
+  <!-- Font Awesome for social media icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <!-- SHOP NAME (SEPARATE LINE) -->
+    <div class="header-top">
+      <div class="logo">
+        Roast House Cafe
+        <span class="tagline">Freshly Roasted • Locally Loved</span>
+      </div>
+    </div>
+
+    <!-- BUTTONS / LINKS (ONE LINE) -->
+    <div class="header-bottom">
+
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="flavours.html">Flavours</a>
+        <a href="products.html">Our Coffee</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="visit.html">Our Cafes</a>
+        <a href="about.html">About Us</a>
+        <a href="ratings.html">Rating</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="auth-buttons">
+        <button id="themeToggle" class="btn-outline" title="Toggle Light/Dark Mode">
+          🌙
+        </button>
+
+        <button id="rtlToggle" class="btn-outline" title="Toggle RTL / LTR">
+          RTL
+        </button>
+
+        <a href="login.html" class="btn-outline">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="container">
+      <h2>Contact Roast House Cafe</h2>
+
+      <div class="contact-grid">
+        <!-- LEFT COLUMN -->
+        <div class="contact-card">
+          <h3>Main Branch Address</h3>
+          <p>
+            <strong>Roast House Cafe (Head Office & Flagship Store)</strong><br />
+            No. 45, Brew Street,<br />
+            Near Central Plaza Mall,<br />
+            Anna Nagar West,<br />
+            Chennai – 600040,<br />
+            Tamil Nadu, India
+          </p>
+
+          <h3>Official Email</h3>
+          <p>
+            For general enquiries, partnerships, and feedback:<br />
+            <strong>roasthousecafe@gmail.com</strong>
+          </p>
+
+          <h3>Support Hours</h3>
+          <p>
+            Monday – Saturday: 9:00 AM – 9:00 PM<br />
+            Sunday: 10:00 AM – 6:00 PM
+          </p>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="contact-card">
+          <h3>Admin Team</h3>
+          <ul>
+            <li><strong>Bala Sankar</strong> — Co-Founder & Operations</li>
+            <li><strong>Kanaga Bala</strong> — Cafe Management</li>
+            <li><strong>Afshaan Fathima</strong> — Customer Relations</li>
+          </ul>
+
+          <h3>Technical Support</h3>
+          <p>
+            For website, login, subscription, or technical issues:<br />
+            <strong>Bala Sankar</strong><br />
+            Phone: <strong>9344714150</strong><br />
+            Email: <strong>tech@roasthousecafe.com</strong>
+          </p>
+
+          <h3>We’d Love to Hear From You</h3>
+          <p>
+            Whether it’s about our coffee, subscriptions, cafe locations, or
+            feedback, our team is always happy to help you. Reach out to us
+            anytime — we value every customer and every message.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- LEFT : Shop Name -->
+      <div class="footer-left">
+        <h3>Roast House Cafe</h3>
+        <p>Fresh Coffee. Fresh Mood.</p>
+      </div>
+
+      <!-- CENTER : Navigation Links -->
+      <div class="footer-center">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Social Media Icons + Error Page -->
+        <div class="footer-social">
+          <a href="https://www.facebook.com" target="_blank" class="social-icon facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="https://www.twitter.com" target="_blank" class="social-icon twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+
+          <a href="https://www.instagram.com" target="_blank" class="social-icon instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <!-- ERROR PAGE ICON -->
+          <a href="error.html" title="Report Error / 404 Page" class="social-icon error">
+            <i class="fas fa-triangle-exclamation"></i>
+          </a>
+        </div>
+      </div> <!-- ✅ THIS WAS MISSING -->
+
+      <!-- RIGHT : Administrative Details -->
+      <div class="footer-right">
+        <h4>Admin</h4>
+        <p><strong>Manager:</strong> Bala Sankar</p>
+        <p><strong>Email:</strong> admin@beanbrew.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Location:</strong> Chennai, Tamil Nadu</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Bean & Brew Cafe. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- SCRIPTS -->
+  <script>
+    // HAMBURGER MENU TOGGLE
+    const hamburgerBtn = document.getElementById("hamburger-btn");
+    const mainNav = document.getElementById("main-nav");
+    const authButtons = document.querySelector(".auth-buttons");
+
+    if (hamburgerBtn && mainNav) {
+      hamburgerBtn.addEventListener("click", () => {
+        mainNav.classList.toggle("active");
+        if (authButtons) authButtons.classList.toggle("active");
+
+        // Toggle icon between bars and times (X)
+        const icon = hamburgerBtn.querySelector("i");
+        if (mainNav.classList.contains("active")) {
+          icon.classList.remove("fa-bars");
+          icon.classList.add("fa-times");
+        } else {
+          icon.classList.remove("fa-times");
+          icon.classList.add("fa-bars");
+        }
+      });
+    }
+  </script>
+  <!-- THEME SCRIPT -->
+  <script>
+    const toggleBtn = document.getElementById("themeToggle");
+
+    toggleBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+
+      if (document.body.classList.contains("dark-mode")) {
+        localStorage.setItem("theme", "dark");
+        toggleBtn.textContent = "☀️";
+      } else {
+        localStorage.setItem("theme", "light");
+        toggleBtn.textContent = "🌙";
+      }
+    });
+
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark-mode");
+      toggleBtn.textContent = "☀️";
+    }
+  </script>
+  <script>
+    // RTL GLOBAL HANDLER
+    const rtlBtn = document.getElementById("rtlToggle");
+
+    function applyDir(dir) {
+      document.documentElement.setAttribute("dir", dir);
+      localStorage.setItem("dir", dir);
+    }
+
+    if (rtlBtn) {
+      rtlBtn.addEventListener("click", () => {
+        const currentDir =
+          document.documentElement.getAttribute("dir") || "ltr";
+        const newDir = currentDir === "rtl" ? "ltr" : "rtl";
+        applyDir(newDir);
+      });
+    }
+
+    // Apply saved direction on EVERY page load
+    const savedDir = localStorage.getItem("dir");
+    if (savedDir) {
+      document.documentElement.setAttribute("dir", savedDir);
+    }
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>404 Error | Roast House Cafe</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- HEADER (SAME AS INDEX) -->
+  <!-- HEADER -->
+  <header class="site-header">
+    <!-- SHOP NAME (SEPARATE LINE) -->
+    <div class="header-top">
+      <div class="logo">
+        Roast House Cafe
+        <span class="tagline">Freshly Roasted • Locally Loved</span>
+      </div>
+    </div>
+
+    <!-- BUTTONS / LINKS (ONE LINE) -->
+    <div class="header-bottom">
+
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="flavours.html">Flavours</a>
+        <a href="products.html">Our Coffee</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="visit.html">Our Cafes</a>
+        <a href="about.html">About Us</a>
+        <a href="ratings.html">Rating</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="auth-buttons">
+        <button id="themeToggle" class="btn-outline" title="Toggle Light/Dark Mode">
+          🌙
+        </button>
+
+        <button id="rtlToggle" class="btn-outline" title="Toggle RTL / LTR">
+          RTL
+        </button>
+
+        <a href="login.html" class="btn-outline">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 404 CONTENT -->
+  <section class="section">
+    <div class="container" style="text-align: center; padding: 80px 20px">
+      <i class="fas fa-triangle-exclamation" style="font-size: 80px; color: #c0392b; margin-bottom: 20px"></i>
+
+      <h1 style="font-size: 72px; margin-bottom: 10px">404</h1>
+      <h2>Page Not Found</h2>
+
+      <p style="margin-top: 15px; font-size: 16px">
+        The page you are trying to reach does not exist or may have been
+        moved.
+      </p>
+
+      <p style="margin-top: 10px">
+        Please use the navigation menu or return to the homepage.
+      </p>
+
+      <div style="margin-top: 30px">
+        <a href="index.html" class="btn">Go to Home</a>
+        <a href="contact.html" class="btn">Contact Support</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (SAME AS INDEX) -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h3>Roast House Cafe</h3>
+        <p>Fresh Coffee. Fresh Mood.</p>
+      </div>
+
+      <div class="footer-center">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="footer-social">
+          <a href="https://www.facebook.com" target="_blank" class="social-icon facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="https://www.twitter.com" target="_blank" class="social-icon twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+
+          <a href="https://www.instagram.com" target="_blank" class="social-icon instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="error.html" title="404 Error" class="social-icon error">
+            <i class="fas fa-triangle-exclamation"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h4>Admin</h4>
+        <p><strong>Manager:</strong> Bala Sankar</p>
+        <p><strong>Email:</strong> admin@beanbrew.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Location:</strong> Chennai, Tamil Nadu</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Bean & Brew Cafe. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- HAMBURGER MENU SCRIPT -->
+  <script>
+    const hamburgerBtn = document.getElementById("hamburger-btn");
+    const mainNav = document.getElementById("main-nav");
+    const authButtons = document.querySelector(".auth-buttons");
+
+    if (hamburgerBtn && mainNav) {
+      hamburgerBtn.addEventListener("click", () => {
+        mainNav.classList.toggle("active");
+        if (authButtons) authButtons.classList.toggle("active");
+
+        // Toggle icon between bars and times (X)
+        const icon = hamburgerBtn.querySelector("i");
+        if (mainNav.classList.contains("active")) {
+          icon.classList.remove("fa-bars");
+          icon.classList.add("fa-times");
+        } else {
+          icon.classList.remove("fa-times");
+          icon.classList.add("fa-bars");
+        }
+      });
+    }
+  </script>
+
+  <!-- SAME SCRIPTS -->
+  <script>
+    // DARK MODE
+    const toggleBtn = document.getElementById("themeToggle");
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+          localStorage.setItem("theme", "dark");
+          toggleBtn.textContent = "☀️";
+        } else {
+          localStorage.setItem("theme", "light");
+          toggleBtn.textContent = "🌙";
+        }
+      });
+
+      if (localStorage.getItem("theme") === "dark") {
+        document.body.classList.add("dark-mode");
+        toggleBtn.textContent = "☀️";
+      }
+    }
+
+    // RTL
+    const rtlBtn = document.getElementById("rtlToggle");
+
+    function applyDir(dir) {
+      document.documentElement.setAttribute("dir", dir);
+      localStorage.setItem("dir", dir);
+    }
+
+    if (rtlBtn) {
+      rtlBtn.addEventListener("click", () => {
+        const currentDir = document.documentElement.getAttribute("dir");
+        const newDir = currentDir === "rtl" ? "ltr" : "rtl";
+        applyDir(newDir);
+      });
+    }
+
+    const savedDir = localStorage.getItem("dir");
+    if (savedDir) {
+      applyDir(savedDir);
+    }
+  </script>
+</body>
+
+</html>

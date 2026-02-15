@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+</html>
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Flavour Details | Roast House Cafe</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Font Awesome for social media icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    .flavour-detail-container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .flavour-detail-container img {
+      width: 420px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .flavour-info h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .flavour-info p {
+      font-size: 17px;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <!-- HEADER -->
+  <!-- HEADER -->
+  <header class="site-header">
+    <!-- SHOP NAME (SEPARATE LINE) -->
+    <div class="header-top">
+      <div class="logo">
+        Roast House Cafe
+        <span class="tagline">Freshly Roasted • Locally Loved</span>
+      </div>
+    </div>
+
+    <!-- BUTTONS / LINKS (ONE LINE) -->
+    <div class="header-bottom">
+
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="flavours.html">Flavours</a>
+        <a href="products.html">Our Coffee</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="visit.html">Our Cafes</a>
+        <a href="about.html">About Us</a>
+        <a href="ratings.html">Rating</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="auth-buttons">
+        <button id="themeToggle" class="btn-outline" title="Toggle Light/Dark Mode">
+          🌙
+        </button>
+
+        <button id="rtlToggle" class="btn-outline" title="Toggle RTL / LTR">
+          RTL
+        </button>
+
+        <a href="login.html" class="btn-outline">Login</a>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- FLAVOUR DETAILS -->
+  <section class="flavour-detail-container">
+    <img id="flavourImage" src="" alt="Flavour Image" />
+
+    <div class="flavour-info">
+      <h1 id="flavourName">Loading...</h1>
+      <p id="flavourDesc"></p>
+      <p><strong>Origin:</strong> <span id="flavourOrigin"></span></p>
+      <p><strong>Best For:</strong> <span id="flavourBest"></span></p>
+      <p><strong>Special Note:</strong> <span id="flavourNote"></span></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- LEFT : Shop Name -->
+      <div class="footer-left">
+        <h3>Roast House Cafe</h3>
+        <p>Fresh Coffee. Fresh Mood.</p>
+      </div>
+
+      <!-- CENTER : Navigation Links -->
+      <div class="footer-center">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Social Media Icons + Error Page -->
+        <div class="footer-social">
+          <a href="https://www.facebook.com" target="_blank" class="social-icon facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="https://www.twitter.com" target="_blank" class="social-icon twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+
+          <a href="https://www.instagram.com" target="_blank" class="social-icon instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <!-- ERROR PAGE ICON -->
+          <a href="error.html" title="Report Error / 404 Page" class="social-icon error">
+            <i class="fas fa-triangle-exclamation"></i>
+          </a>
+        </div>
+      </div> <!-- ✅ THIS WAS MISSING -->
+
+      <!-- RIGHT : Administrative Details -->
+      <div class="footer-right">
+        <h4>Admin</h4>
+        <p><strong>Manager:</strong> Bala Sankar</p>
+        <p><strong>Email:</strong> admin@beanbrew.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Location:</strong> Chennai, Tamil Nadu</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Bean & Brew Cafe. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script>
+    const flavours = {
+      "french-roast": {
+        name: "French Roast",
+        image: "https://images.unsplash.com/photo-1511920170033-f8396924c348",
+        desc: "Bold, smoky dark roast with intense flavor.",
+        origin: "France",
+        best: "Strong coffee lovers",
+        note: "Deep roasted taste",
+      },
+      "italian-roast": {
+        name: "Italian Roast",
+        image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085",
+        desc: "Very dark roast with rich bittersweet flavor.",
+        origin: "Italy",
+        best: "Extra bold drinkers",
+        note: "Classic Italian style",
+      },
+      "espresso-dark": {
+        name: "Espresso Dark",
+        image: "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04",
+        desc: "Strong espresso blend for powerful shots.",
+        origin: "Italy",
+        best: "Espresso lovers",
+        note: "Intense crema",
+      },
+      hazelnut: {
+        name: "Hazelnut",
+        image: "https://images.unsplash.com/photo-1541167760496-1628856ab772",
+        desc: "Nutty flavored coffee with smooth aroma.",
+        origin: "Europe",
+        best: "Flavored coffee fans",
+        note: "Sweet nut taste",
+      },
+      vanilla: {
+        name: "Vanilla",
+        image: "https://images.unsplash.com/photo-1517685352821-92cf88aee5a5",
+        desc: "Sweet vanilla infused creamy coffee.",
+        origin: "Madagascar",
+        best: "Sweet lovers",
+        note: "Smooth and mild",
+      },
+      caramel: {
+        name: "Caramel",
+        image: "https://images.unsplash.com/photo-1510626176961-4b37d0af1f7b",
+        desc: "Rich caramel flavored coffee.",
+        origin: "USA",
+        best: "Dessert coffee lovers",
+        note: "Sweet buttery finish",
+      },
+      mocha: {
+        name: "Mocha",
+        image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd",
+        desc: "Chocolate blended espresso coffee.",
+        origin: "Yemen",
+        best: "Chocolate fans",
+        note: "Sweet cocoa flavor",
+      },
+      "chocolate-truffle": {
+        name: "Chocolate Truffle",
+        image: "https://images.unsplash.com/photo-1511920170033-3df7c9f1f0b6",
+        desc: "Rich chocolate truffle inspired coffee.",
+        origin: "Belgium",
+        best: "Luxury taste lovers",
+        note: "Premium chocolate tone",
+      },
+      "irish-cream": {
+        name: "Irish Cream",
+        image: "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0",
+        desc: "Creamy Irish style flavored coffee.",
+        origin: "Ireland",
+        best: "Creamy coffee lovers",
+        note: "Smooth cream finish",
+      },
+      cinnamon: {
+        name: "Cinnamon",
+        image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+        desc: "Warm cinnamon spiced coffee.",
+        origin: "Sri Lanka",
+        best: "Spice lovers",
+        note: "Warm aroma",
+      },
+      "filter-coffee": {
+        name: "South Indian Filter Coffee",
+        image: "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec",
+        desc: "Traditional strong South Indian filter coffee.",
+        origin: "Tamil Nadu, India",
+        best: "Strong coffee lovers",
+        note: "Authentic taste",
+      },
+      cardamom: {
+        name: "Cardamom Coffee",
+        image: "https://images.unsplash.com/photo-1541167760496-1628856ab772",
+        desc: "Coffee infused with cardamom spice.",
+        origin: "India",
+        best: "Spiced coffee fans",
+        note: "Aromatic spice",
+      },
+      coconut: {
+        name: "Coconut Coffee",
+        image: "https://images.unsplash.com/photo-1551024601-bec78aea704b",
+        desc: "Tropical coconut flavored coffee.",
+        origin: "Kerala, India",
+        best: "Tropical taste lovers",
+        note: "Smooth coconut aroma",
+      },
+      almond: {
+        name: "Almond Delight",
+        image: "https://images.unsplash.com/photo-1521302080334-4bebac2763a6",
+        desc: "Nutty almond flavored coffee.",
+        origin: "USA",
+        best: "Nut flavor fans",
+        note: "Light nut sweetness",
+      },
+      butterscotch: {
+        name: "Butterscotch",
+        image: "https://images.unsplash.com/photo-1544787219-7f47ccb76574",
+        desc: "Sweet buttery butterscotch coffee.",
+        origin: "UK",
+        best: "Sweet tooth",
+        note: "Rich buttery taste",
+      },
+      "pumpkin-spice": {
+        name: "Pumpkin Spice",
+        image: "https://images.unsplash.com/photo-1509785307050-d4066910ec1e",
+        desc: "Seasonal pumpkin spice blend.",
+        origin: "USA",
+        best: "Seasonal lovers",
+        note: "Autumn special",
+      },
+      ethiopian: {
+        name: "Ethiopian",
+        image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+        desc: "Floral and fruity African coffee.",
+        origin: "Ethiopia",
+        best: "Light roast lovers",
+        note: "Bright acidity",
+      },
+      colombian: {
+        name: "Colombian",
+        image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+        desc: "Balanced smooth Colombian beans.",
+        origin: "Colombia",
+        best: "All coffee drinkers",
+        note: "Well balanced",
+      },
+      brazilian: {
+        name: "Brazilian",
+        image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+        desc: "Nutty low-acid Brazilian coffee.",
+        origin: "Brazil",
+        best: "Mild coffee fans",
+        note: "Smooth body",
+      },
+      "house-blend": {
+        name: "House Blend",
+        image: "https://images.unsplash.com/photo-1511920170033-f8396924c348",
+        desc: "Signature blend of premium beans.",
+        origin: "Roast House Cafe",
+        best: "Regular customers",
+        note: "Signature taste",
+      },
+      "cold-brew": {
+        name: "Cold Brew",
+        image: "https://images.unsplash.com/photo-1553530979-6d3b27f0b6b3",
+        desc: "Slow brewed cold coffee.",
+        origin: "Japan",
+        best: "Cold coffee lovers",
+        note: "Low acidity",
+      },
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const key = params.get("flavour");
+
+    if (flavours[key]) {
+      const f = flavours[key];
+      flavourName.textContent = f.name;
+      flavourImage.src = f.image;
+      flavourDesc.textContent = f.desc;
+      flavourOrigin.textContent = f.origin;
+      flavourBest.textContent = f.best;
+      flavourNote.textContent = f.note;
+    } else {
+      flavourName.textContent = "Flavour Not Found";
+      flavourDesc.textContent = "Please check flavour link key.";
+    }
+  </script>
+  <script>
+    // HAMBURGER MENU TOGGLE
+    const hamburgerBtn = document.getElementById("hamburger-btn");
+    const mainNav = document.getElementById("main-nav");
+    const authButtons = document.querySelector(".auth-buttons");
+
+    if (hamburgerBtn && mainNav) {
+      hamburgerBtn.addEventListener("click", () => {
+        mainNav.classList.toggle("active");
+        if (authButtons) authButtons.classList.toggle("active");
+
+        // Toggle icon between bars and times (X)
+        const icon = hamburgerBtn.querySelector("i");
+        if (mainNav.classList.contains("active")) {
+          icon.classList.remove("fa-bars");
+          icon.classList.add("fa-times");
+        } else {
+          icon.classList.remove("fa-times");
+          icon.classList.add("fa-bars");
+        }
+      });
+    }
+  </script>
+  <script>
+    const toggleBtn = document.getElementById("themeToggle");
+
+    toggleBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+
+      // Save preference
+      if (document.body.classList.contains("dark-mode")) {
+        localStorage.setItem("theme", "dark");
+        toggleBtn.textContent = "☀️";
+      } else {
+        localStorage.setItem("theme", "light");
+        toggleBtn.textContent = "🌙";
+      }
+    });
+
+    // Load saved theme on page load
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark-mode");
+      toggleBtn.textContent = "☀️";
+    }
+  </script>
+  <script>
+    // RTL GLOBAL HANDLER
+    const rtlBtn = document.getElementById("rtlToggle");
+
+    function applyDir(dir) {
+      document.documentElement.setAttribute("dir", dir);
+      localStorage.setItem("dir", dir);
+    }
+
+    if (rtlBtn) {
+      rtlBtn.addEventListener("click", () => {
+        const currentDir =
+          document.documentElement.getAttribute("dir") || "ltr";
+        const newDir = currentDir === "rtl" ? "ltr" : "rtl";
+        applyDir(newDir);
+      });
+    }
+
+    // Apply saved direction on EVERY page load
+    const savedDir = localStorage.getItem("dir");
+    if (savedDir) {
+      document.documentElement.setAttribute("dir", savedDir);
+    }
+  </script>
+
+</body>
+
+</html>

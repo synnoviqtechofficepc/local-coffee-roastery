@@ -1,0 +1,889 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4efe9;
+  color: #3b2f2f;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #2b1b14, #4b2e1e);
+  color: white;
+  padding: 20px 0;
+}
+
+/* ===== HEADER LAYOUT FIX ===== */
+
+.header-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  /* prevents collapsing */
+  gap: 15px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 12px;
+  margin-left: auto;
+  /* push to right */
+}
+
+.auth-buttons a {
+  text-decoration: none !important;
+}
+
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #d2b48c;
+}
+
+/* HERO */
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") no-repeat center/cover;
+  color: white;
+  padding: 140px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #c7a17a;
+  color: #2b1b14;
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #b08a5a;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 20px;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 40px;
+  color: #2b1b14;
+}
+
+/* GRID & CARDS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card .content {
+  padding: 20px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #3b2f2f;
+}
+
+/* ABOUT */
+.about-box {
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  font-size: 18px;
+}
+
+/* SUBSCRIPTIONS */
+.price {
+  font-size: 28px;
+  color: #c7a17a;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+/* LOCATIONS */
+.location {
+  background: linear-gradient(135deg, #ede4d6, #f7f3ee);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+}
+
+/* FOOTER */
+.site-footer {
+  background: var(--footer-bg, #111);
+  color: var(--footer-text, #fff);
+  padding: 40px 20px 15px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+  flex: 1;
+}
+
+.footer-left h3 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.footer-center {
+  text-align: center;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.footer-links li a {
+  text-decoration: none;
+  color: inherit;
+  /* NOT BLUE */
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+
+.footer-links li a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* AUTH PAGES (LOGIN & SIGNUP) */
+
+.auth-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600") no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.auth-box {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.auth-box h2 {
+  margin-bottom: 10px;
+  color: #3e2723;
+}
+
+.auth-box p {
+  margin-bottom: 25px;
+  color: #666;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.auth-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.auth-link a {
+  color: #6f4e37;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ===== AUTH BUTTON STYLES ===== */
+
+.btn-outline {
+  border: 2px solid #c7a17a;
+  color: #c7a17a;
+  background: transparent;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: #c7a17a;
+  color: #2b1b14;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-outline:hover,
+.btn-primary:hover {
+  background: #b08a5a;
+  color: #2b1b14;
+}
+
+/* ============================= */
+/*        DARK MODE THEME        */
+/* ============================= */
+
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+/* Header */
+body.dark-mode header {
+  background: linear-gradient(90deg, #000000, #1a1a1a);
+}
+
+body.dark-mode nav a {
+  color: #e0e0e0;
+}
+
+body.dark-mode nav a:hover {
+  color: #c7a17a;
+}
+
+/* Hero */
+body.dark-mode .hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") no-repeat center/cover;
+}
+
+/* Sections */
+body.dark-mode .section {
+  background: #121212;
+}
+
+body.dark-mode .section h2 {
+  color: #f5f5f5;
+}
+
+/* Cards */
+body.dark-mode .card {
+  background: #1e1e1e;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+body.dark-mode .card h3,
+body.dark-mode .card p,
+body.dark-mode .card li {
+  color: #e0e0e0;
+}
+
+/* About / White Boxes */
+body.dark-mode .about-box {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* Locations */
+body.dark-mode .location {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* Buttons */
+body.dark-mode .btn,
+body.dark-mode .btn-primary {
+  background: #c7a17a;
+  color: #2b1b14;
+}
+
+body.dark-mode .btn-outline {
+  border-color: #c7a17a;
+  color: #c7a17a;
+}
+
+/* Footer */
+body.dark-mode footer {
+  background: #000000;
+  color: #cccccc;
+}
+
+/* Forms & Inputs */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background: #2a2a2a;
+  color: #ffffff;
+  border: 1px solid #555;
+}
+
+/* Auth Boxes */
+body.dark-mode .auth-box {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* ============================= */
+/*        DARK MODE THEME        */
+/* ============================= */
+
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+/* Header */
+body.dark-mode header {
+  background: linear-gradient(90deg, #000000, #1a1a1a);
+}
+
+body.dark-mode nav a {
+  color: #e0e0e0;
+}
+
+body.dark-mode nav a:hover {
+  color: #c7a17a;
+}
+
+/* Hero */
+body.dark-mode .hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") no-repeat center/cover;
+}
+
+/* Sections */
+body.dark-mode .section {
+  background: #121212;
+}
+
+body.dark-mode .section h2 {
+  color: #f5f5f5;
+}
+
+/* Cards */
+body.dark-mode .card {
+  background: #1e1e1e;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+body.dark-mode .card h3,
+body.dark-mode .card p,
+body.dark-mode .card li {
+  color: #e0e0e0;
+}
+
+/* About / White Boxes */
+body.dark-mode .about-box {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* Locations */
+body.dark-mode .location {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* Buttons */
+body.dark-mode .btn,
+body.dark-mode .btn-primary {
+  background: #c7a17a;
+  color: #2b1b14;
+}
+
+body.dark-mode .btn-outline {
+  border-color: #c7a17a;
+  color: #c7a17a;
+}
+
+/* Footer */
+body.dark-mode footer {
+  background: #000000;
+  color: #cccccc;
+}
+
+/* Forms & Inputs */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background: #2a2a2a;
+  color: #ffffff;
+  border: 1px solid #555;
+}
+
+/* Auth Boxes */
+body.dark-mode .auth-box {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+/* ============================= */
+/*        CONTACT PAGE          */
+/* ============================= */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.contact-card {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.contact-card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #2b1b14;
+  border-bottom: 2px solid #c7a17a;
+  padding-bottom: 6px;
+}
+
+.contact-card p,
+.contact-card li {
+  font-size: 16px;
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.contact-card ul {
+  padding-left: 18px;
+  margin-bottom: 20px;
+}
+
+/* Dark mode for contact page */
+body.dark-mode .contact-card {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark-mode .contact-card h3 {
+  color: #f5f5f5;
+  border-bottom-color: #c7a17a;
+}
+
+.footer-social {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-icon {
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.social-icon.facebook {
+  color: #1877f2;
+  /* Facebook Blue */
+}
+
+.social-icon.twitter {
+  color: #1da1f2;
+  /* Twitter Blue */
+}
+
+.social-icon.instagram {
+  color: #e4405f;
+  /* Instagram Pink */
+}
+
+.social-icon:hover {
+  opacity: 0.8;
+}
+
+/* ========
+/* =========================
+   NAV BUTTONS ONE LINE ONLY
+   ========================= */
+
+/* Keep logo on its own line (no change needed normally) */
+
+/* Force nav links in one straight row */
+.main-nav {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+/* Force right-side buttons in one row */
+.auth-buttons {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  align-items: center;
+  white-space: nowrap;
+}
+
+/* =========================
+   HEADER TWO LINE LAYOUT
+   ========================= */
+
+.site-header {
+  border-bottom: 1px solid #ddd;
+}
+
+/* TOP LINE - SHOP NAME */
+.header-top {
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* BOTTOM LINE - ALL BUTTONS */
+.header-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  flex-wrap: nowrap;
+}
+
+/* NAV LINKS ONE LINE */
+.main-nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+/* RIGHT SIDE BUTTONS ONE LINE */
+.auth-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: nowrap;
+  align-items: center;
+  white-space: nowrap;
+}
+
+/* =========================
+   HAMBURGER MENU & RESPONSIVE
+   ========================= */
+
+/* Default: Hide hamburger on desktop */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .header-bottom {
+    flex-wrap: wrap;
+    /* Allow items to wrap */
+  }
+
+  /* Show hamburger */
+  .hamburger {
+    display: block;
+    margin-left: auto;
+    /* Push to right */
+  }
+
+  /* Hide Nav & Auth by default on mobile */
+  .main-nav,
+  .auth-buttons {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    text-align: center;
+    background: #2b1b14;
+    /* Solid background */
+    padding: 0;
+    /* Remove absolute positioning to fix overlap/stacking issues. 
+       This will make the menu push the content down. */
+    position: static;
+    z-index: 1000;
+  }
+
+  /* Show menu when active */
+  .main-nav.active {
+    display: flex;
+    order: 3;
+    /* Ensure it comes after hamburger */
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* Make links block for bigger touch area */
+  .main-nav a {
+    display: block;
+    padding: 15px;
+    font-size: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    margin: 0;
+  }
+
+  /* Show auth buttons when active */
+  .auth-buttons.active {
+    display: flex;
+    flex-direction: column;
+    /* Stack buttons vertically on mobile for better touch targets */
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background: #2b1b14;
+    padding: 20px 0;
+    order: 4;
+    /* Ensure it comes after nav */
+    gap: 15px;
+  }
+
+  .auth-buttons.active button,
+  .auth-buttons.active a {
+    width: 80%;
+    /* Make buttons wider on mobile */
+    max-width: 300px;
+  }
+}
+
+/* REVISED MOBILE MENU CSS */
+@media (max-width: 768px) {
+  .header-bottom {
+    /* Allow wrapping for the menu items to drop down if we use flow? 
+       No, we want absolute overlay. */
+    position: relative;
+  }
+
+  .main-nav,
+  .auth-buttons {
+    display: none;
+    width: 100%;
+    background: #2b1b14;
+    /* Solid background */
+    padding: 10px 0;
+    text-align: center;
+    position: absolute;
+    left: 0;
+    z-index: 999;
+  }
+
+  .main-nav.active {
+    display: flex;
+    flex-direction: column;
+    top: 100%;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .auth-buttons.active {
+    display: flex;
+    justify-content: center;
+    /* Position needs to be below main-nav. 
+       Since we can't easily connect them in absolute flow,
+       Let's change strategy: 
+       Make a "mobile-menu-container" wrap if we could, but we can't change HTML structure heavily?
+       
+       Wait, we can just let JS calculate top? No.
+       
+       Simpler: When active, just make them static (block) and let them push content down?
+       Current request: "check in mobile phones the header should come in hamburger icon" -> standard req.
+       Pushing content is often safer.
+    */
+    position: static;
+    /* Pushes hero down */
+    background: #2b1b14;
+  }
+
+  .main-nav.active {
+    position: static;
+    /* Pushes content down */
+  }
+
+  /* If buttons are static, they will appear in flow. */
+  .hamburger {
+    margin-left: auto;
+    /* Push to right */
+  }
+}
+
+/* =========================
+   LOGIN PAGE BUTTON FIX
+   ========================= */
+
+.auth-box .login-btn {
+  width: auto;
+  /* NOT full width */
+  padding: 10px 30px;
+  /* Compact size */
+  display: block;
+  margin: 20px auto 0;
+  /* CENTER horizontally */
+  font-size: 15px;
+}
+
+/* =========================
+   FOOTER ADMIN ALIGN FIX
+   ========================= */
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  /* Align all to top */
+  gap: 30px;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-right .admin-details p {
+  margin: 4px 0;
+  line-height: 1.5;
+}
+
+/* =========================
+   FORCE FOOTER RIGHT ALIGN
+   ========================= */
+
+.site-footer .footer-container {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  width: 100%;
+}
+
+.site-footer .footer-left,
+.site-footer .footer-center,
+.site-footer .footer-right {
+  flex: 1 !important;
+}
+
+.site-footer .footer-right {
+  text-align: right !important;
+  padding-left: 20px;
+}
+
+.site-footer .footer-right h4 {
+  margin-bottom: 10px;
+}
+
+.site-footer .footer-right p {
+  margin: 4px 0;
+  line-height: 1.6;
+}
